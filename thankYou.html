@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thank You</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="card">
+    <div class="illustration">
+      <img src="images/illustration-thank-you.svg" alt="Thank You Illustration" class="imagen">
+    </div>
+    <div class="rating-display">
+      You selected <span id="display-rating">0</span> out of 5
+    </div>
+    <h1>Thank you!</h1>
+    <p>We appreciate you taking the time to give a rating. If you ever need more support, don't hesitate to get in touch!</p>
+  </div>
+
+  <script>
+    // 1) Intentar leer de la URL (?rating=3)
+    const params = new URLSearchParams(window.location.search);
+    let rating = params.get('rating');
+
+    // 2) Si no está en la URL, leer de sessionStorage
+    if (!rating) {
+      rating = sessionStorage.getItem('selectedRating');
+    }
+
+    // 3) Fallback por si no hay nada
+    if (!rating) rating = '0';
+
+    document.getElementById('display-rating').textContent = rating;
+  </script>
+</body>
+</html>

@@ -1,0 +1,136 @@
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: hsl(216, 12%, 8%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container_0 {
+  background-color: hsl(213, 19%, 18%);
+  border-radius: 30px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+  width: 285px;
+  height: 300px;
+}
+
+.icono_imagen {
+  background-color: hsl(214, 16%, 20%);
+  padding: 10px;
+  border-radius: 50%;
+  width: 20px;  
+  height: 20px;
+  margin-bottom: 30px;
+  display: block;
+}
+
+.container_titulo {
+  color: hsl(0, 100%, 100%);
+  font-size: 24px;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.container_description {
+  color:  hsl(217, 12%, 63%);
+  font-size: 12px;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.numbers {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+
+.n_btn {
+  background-color: hsl(214, 16%, 20%);
+  color: #757070;
+  border: none;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.n_btn:hover {
+  background-color: hsl(25, 97%, 53%);
+}
+
+.n_btn.selected {
+  background-color: hsl(0, 0%, 100%);
+  color: hsl(216, 12%, 8%);
+}
+
+.submit-button {
+  background-color: hsl(25, 97%, 53%);
+  color: hsl(216, 12%, 8%);
+  border: none;
+  border-radius: 200px;
+  padding: 12px 30px;
+  font-size: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  width: 100%; 
+  max-width: 300px; 
+  display: block; 
+  margin: 0 auto; 
+  font-family: 'Lucida Sans', sans-serif;
+  letter-spacing: 1px; 
+  box-shadow: 0 0 8px 2px rgba(0, 0, 0, 0.3);
+}
+
+.submit-button:hover {
+  background-color: hsl(0, 100%, 100%);
+}
+
+/* thankYou */
+.card {
+    background: radial-gradient(circle at top, #252d37, #171e28);
+    border-radius: 25px;
+    padding: 30px;
+    max-width: 338px;
+    text-align: center;
+}
+
+.rating-display {
+    background-color: #252d37;
+    color: #fb7413;
+    padding: 8px 15px;
+    border-radius: 20px;
+    display: inline-block;
+    margin: 20px 0;
+    font-size: 14px;
+}
+
+h1 {
+    margin: 20px 0 10px;
+    font-size: 26px;
+    color:hsl(0, 100%, 100%);
+}
+
+p {
+    color: #7c8798;
+    line-height: 1.5;
+    font-size: 15px;
+    margin: 10px 0;
+}
+
+.illustration {
+    position: relative;
+    left: 50px; 
+    width: 220px;
+}
+
+.illustration svg {
+    width: 100%;
+    height: auto;
+}
